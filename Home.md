@@ -21,13 +21,14 @@ Inteligencia de Negocios
 Haydemar Núñez
 
 ## ENTREGABLES:
-# Documento:
 
-1. Modelos analíticos desarrollados (Software) y todo lo relacionado con el proyecto para poder ejecutarlos el día de la sustentación:
+### Documento:
 
-2. Video o en enlace al mismo:
+### Modelos analíticos desarrollados (Software) y todo lo relacionado con el proyecto para poder ejecutarlos el día de la sustentación:
 
-3. Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:
+### Video o en enlace al mismo:
+
+### Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:
 
 
 
