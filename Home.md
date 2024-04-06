@@ -4,9 +4,12 @@
 
 ### Elaborado por: 
 
-Andres Felipe Guerrero Sarmiento – 202015143
-Julian Camilo Rivera — 202013338
-Ricardo Andrés Sanchez Alvarez — 202014809
+- Andres Felipe Guerrero Sarmiento – 202015143
+
+- Julian Camilo Rivera — 202013338
+
+- Ricardo Andrés Sanchez Alvarez — 202014809
+
 
 ### Institución: 
 Universidad De Los Andes 
