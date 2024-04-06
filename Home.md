@@ -17,8 +17,10 @@ Universidad De Los Andes
 ### Curso: 
 Inteligencia de Negocios
 
-### Profesor: 
-Haydemar Núñez
+### Profesores: 
+- Haydemar Núñez
+- María Del Pilar Villamil
+
 
 ## ENTREGABLES:
 
@@ -30,8 +32,27 @@ Haydemar Núñez
 
 ### Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:
 
+## Actividades y encargados
+
+1. Entendimiento del caso de negocio y sus necesidades - Julián Rivera.
+2. Entendimiento de los datos - Andrés Guerrero, Julián Rivera, Ricardo Sánchez.
+3. Carga de los datos - Andrés Guerrero.
+4. Preprocesamiento de los datos - Andrés Guerrero.
+6. División de datos de entrenamiento y prueba - Andrés Guerrero.
+7. Implementación Random Forest - Julián Rivera.
+8. Implementación SVM - Julián Rivera. 
+9. Implementación Ada Booster - Andrés Guerrero.
+10. Implemetanción Naive Bayes - Ricardo Sánchez.
+11. Implementación KNN- Julián Rivera.
+12. Implementar que se visualicen los resultados - Ricardo Sánchez.
+13. Análisis de calidad de los modelos - Ricardo Sánchez.
+14. Relacionamiento de resultados con el caso de negocio - Ricardo Sánchez.
+15. Realización del documento de entrega - Andrés Guerrero, Julián Rivera, Ricardo Sánchez.
+16. Realizar video - Ricardo Sánchez.
 
 
+## Reuniones
 
-
-
+* 4/04/2024: Reunión inicial de lanzamiento y socialización de las actividades a realizar por los estudiantes de business inteligence a los estudiantes que están viendo estadística.
+* 11/04/2024: Reunión para exponer los resultados obtenidos y socializar las actividades asociadas a la realización del aplicativo web. Primera presentación de los mocks del aplicativo.
+*18/04/2024: Reunión para exponer el resultado final del aplicativo web, pulir detalles y estética del mismo.
