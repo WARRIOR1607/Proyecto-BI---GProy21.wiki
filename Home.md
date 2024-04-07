@@ -30,7 +30,7 @@ Inteligencia de Negocios
 
 ### Modelos analíticos desarrollados (Software) y todo lo relacionado con el proyecto para poder ejecutarlos el día de la sustentación:
 
-### Video o en enlace al mismo:
+### Video o en enlace al mismo: [video ](https://youtu.be/sdGqrc0d7s8)
 
 ### Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:
 
