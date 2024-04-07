@@ -28,11 +28,11 @@ Inteligencia de Negocios
 
 ### Documento:[Documento](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/blob/main/PROYECTO%20ETAPA%201.pdf)
 
-### Modelos analíticos desarrollados (Software) y todo lo relacionado con el proyecto para poder ejecutarlos el día de la sustentación:
+### Modelos analíticos desarrollados (Software) y todo lo relacionado con el proyecto para poder ejecutarlos el día de la sustentación:[Modelo](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/tree/main/Modelo)
 
 ### Video o en enlace al mismo: [video ](https://youtu.be/sdGqrc0d7s8)
 
-### Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:
+### Datos de prueba compartidos, en formato csv, con la etiqueta asignada por su modelo:[predicciones](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/tree/main/Predicciones)
 
 ## Actividades y encargados
 
