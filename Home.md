@@ -58,3 +58,11 @@ Inteligencia de Negocios
 * 4/04/2024: Reunión inicial de lanzamiento y socialización de las actividades a realizar por los estudiantes de business inteligence a los estudiantes que están viendo estadística.
 * 11/04/2024: Reunión para exponer los resultados obtenidos y socializar las actividades asociadas a la realización del aplicativo web. Primera presentación de los mocks del aplicativo.
 *18/04/2024: Reunión para exponer el resultado final del aplicativo web, pulir detalles y estética del mismo.
+
+
+## ETAPA 2 |  Automatización y uso de modelos de analítica de textos 
+## ENTREGABLES:
+### Documento:
+### Video o en enlace al mismo: [video ](https://youtu.be/KwGlLhl92mg)
+
+
