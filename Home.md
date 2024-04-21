@@ -1,6 +1,6 @@
 # PROYECTO 1
 
-
+### Elaborado por: 
 - Andres Felipe Guerrero Sarmiento – 202015143
 
 - Julian Camilo Rivera — 202013338
@@ -19,7 +19,7 @@ Inteligencia de Negocios
 - María Del Pilar Villamil
 
 [ ETAPA 1 | CONSTRUCCIÓN DE MODELOS DE ANALITICA DE TEXTOS](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/wiki/Etapa-1)
-### Elaborado por: 
+
 
 
 
