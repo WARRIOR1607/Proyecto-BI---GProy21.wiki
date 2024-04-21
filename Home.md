@@ -18,7 +18,7 @@ Inteligencia de Negocios
 - Haydemar Núñez
 - María Del Pilar Villamil
 
-[ ##ETAPA 1 | CONSTRUCCIÓN DE MODELOS DE ANALITICA DE TEXTOS](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/wiki/Etapa-1)
+[ ETAPA 1 | CONSTRUCCIÓN DE MODELOS DE ANALITICA DE TEXTOS](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/wiki/Etapa-1)
 ### Elaborado por: 
 
 
