@@ -62,7 +62,7 @@ Inteligencia de Negocios
 
 ## ETAPA 2 |  Automatización y uso de modelos de analítica de textos 
 ## ENTREGABLES:
-### Documento:
+### Documento:[Documento etapa 2](https://github.com/WARRIOR1607/Proyecto-BI---GProy21/blob/main/PROYECTO%20ETAPA%202%20(1).pdf)
 ### Video o en enlace al mismo: [video ](https://youtu.be/KwGlLhl92mg)
 
 
